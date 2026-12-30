@@ -1,0 +1,6 @@
+# Ignore everything in subfolders that has no file extension (compiled binaries)
+*
+!*/
+!*.rs
+!.gitignore
+!*.toml
